@@ -1,0 +1,2002 @@
+fileFormatVersion: 2
+guid: 461ba373eb1fe8648921648bda231ae2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3939431795306830826
+    second: extra_modern_houses_buildings_sheet-removebg-preview_0
+  - first:
+      213: -7884188079922940150
+    second: extra_modern_houses_buildings_sheet-removebg-preview_1
+  - first:
+      213: -4632986768041945317
+    second: extra_modern_houses_buildings_sheet-removebg-preview_2
+  - first:
+      213: -4848061134660631991
+    second: extra_modern_houses_buildings_sheet-removebg-preview_3
+  - first:
+      213: -62952099156076529
+    second: extra_modern_houses_buildings_sheet-removebg-preview_4
+  - first:
+      213: -2371023788815071317
+    second: extra_modern_houses_buildings_sheet-removebg-preview_5
+  - first:
+      213: 3569475397320877019
+    second: extra_modern_houses_buildings_sheet-removebg-preview_6
+  - first:
+      213: 5769160749262152203
+    second: extra_modern_houses_buildings_sheet-removebg-preview_7
+  - first:
+      213: 2801728730185962785
+    second: extra_modern_houses_buildings_sheet-removebg-preview_8
+  - first:
+      213: 1983722628052739697
+    second: extra_modern_houses_buildings_sheet-removebg-preview_9
+  - first:
+      213: -3457409539057690716
+    second: extra_modern_houses_buildings_sheet-removebg-preview_10
+  - first:
+      213: -3073006837951524238
+    second: extra_modern_houses_buildings_sheet-removebg-preview_11
+  - first:
+      213: -3994741070861945525
+    second: extra_modern_houses_buildings_sheet-removebg-preview_12
+  - first:
+      213: -9029745997163811506
+    second: extra_modern_houses_buildings_sheet-removebg-preview_13
+  - first:
+      213: 116715734389533496
+    second: extra_modern_houses_buildings_sheet-removebg-preview_14
+  - first:
+      213: -6579482628423014296
+    second: extra_modern_houses_buildings_sheet-removebg-preview_15
+  - first:
+      213: 479474360505653110
+    second: extra_modern_houses_buildings_sheet-removebg-preview_16
+  - first:
+      213: -4946419343136547842
+    second: extra_modern_houses_buildings_sheet-removebg-preview_17
+  - first:
+      213: 524559683153145023
+    second: extra_modern_houses_buildings_sheet-removebg-preview_18
+  - first:
+      213: -4361713809260844785
+    second: extra_modern_houses_buildings_sheet-removebg-preview_19
+  - first:
+      213: -7034066939152159480
+    second: extra_modern_houses_buildings_sheet-removebg-preview_20
+  - first:
+      213: -9032404299388101747
+    second: extra_modern_houses_buildings_sheet-removebg-preview_21
+  - first:
+      213: -3468348040629851922
+    second: extra_modern_houses_buildings_sheet-removebg-preview_22
+  - first:
+      213: -7812148292765380805
+    second: extra_modern_houses_buildings_sheet-removebg-preview_23
+  - first:
+      213: -5980122016026801136
+    second: extra_modern_houses_buildings_sheet-removebg-preview_24
+  - first:
+      213: 365279281151358422
+    second: extra_modern_houses_buildings_sheet-removebg-preview_25
+  - first:
+      213: -1205791343333037557
+    second: extra_modern_houses_buildings_sheet-removebg-preview_26
+  - first:
+      213: 8483029775764296951
+    second: extra_modern_houses_buildings_sheet-removebg-preview_27
+  - first:
+      213: 3214421675046244637
+    second: extra_modern_houses_buildings_sheet-removebg-preview_28
+  - first:
+      213: 1764445675408524758
+    second: extra_modern_houses_buildings_sheet-removebg-preview_29
+  - first:
+      213: -5058454947149470570
+    second: extra_modern_houses_buildings_sheet-removebg-preview_30
+  - first:
+      213: 8147902485375252627
+    second: extra_modern_houses_buildings_sheet-removebg-preview_31
+  - first:
+      213: 731920307624216079
+    second: extra_modern_houses_buildings_sheet-removebg-preview_32
+  - first:
+      213: 4048718535092907321
+    second: extra_modern_houses_buildings_sheet-removebg-preview_33
+  - first:
+      213: -8616454861588805708
+    second: extra_modern_houses_buildings_sheet-removebg-preview_34
+  - first:
+      213: -4754081024254714526
+    second: extra_modern_houses_buildings_sheet-removebg-preview_35
+  - first:
+      213: 2435122957060989804
+    second: extra_modern_houses_buildings_sheet-removebg-preview_36
+  - first:
+      213: -2454622557497878027
+    second: extra_modern_houses_buildings_sheet-removebg-preview_37
+  - first:
+      213: 3208037846685932985
+    second: extra_modern_houses_buildings_sheet-removebg-preview_38
+  - first:
+      213: 950014010328215275
+    second: extra_modern_houses_buildings_sheet-removebg-preview_39
+  - first:
+      213: 8216385084964855879
+    second: extra_modern_houses_buildings_sheet-removebg-preview_40
+  - first:
+      213: -5841367471732554500
+    second: extra_modern_houses_buildings_sheet-removebg-preview_41
+  - first:
+      213: -2770478798862408808
+    second: extra_modern_houses_buildings_sheet-removebg-preview_42
+  - first:
+      213: 130971192170463291
+    second: extra_modern_houses_buildings_sheet-removebg-preview_43
+  - first:
+      213: -4390584423674433231
+    second: extra_modern_houses_buildings_sheet-removebg-preview_44
+  - first:
+      213: -7318443953169380670
+    second: extra_modern_houses_buildings_sheet-removebg-preview_45
+  - first:
+      213: 8249427364080477865
+    second: extra_modern_houses_buildings_sheet-removebg-preview_46
+  - first:
+      213: -2230667109126314521
+    second: extra_modern_houses_buildings_sheet-removebg-preview_47
+  - first:
+      213: 1128777716485770855
+    second: extra_modern_houses_buildings_sheet-removebg-preview_48
+  - first:
+      213: 6487694166920695679
+    second: extra_modern_houses_buildings_sheet-removebg-preview_49
+  - first:
+      213: -6445059275587031531
+    second: extra_modern_houses_buildings_sheet-removebg-preview_50
+  - first:
+      213: 4537700547618957509
+    second: extra_modern_houses_buildings_sheet-removebg-preview_51
+  - first:
+      213: -8532491959187536898
+    second: extra_modern_houses_buildings_sheet-removebg-preview_52
+  - first:
+      213: -6771324447483748038
+    second: extra_modern_houses_buildings_sheet-removebg-preview_53
+  - first:
+      213: 5715644005638000983
+    second: extra_modern_houses_buildings_sheet-removebg-preview_54
+  - first:
+      213: 5288160497766709886
+    second: extra_modern_houses_buildings_sheet-removebg-preview_55
+  - first:
+      213: -3205674949009242404
+    second: extra_modern_houses_buildings_sheet-removebg-preview_56
+  - first:
+      213: 1089631076441663515
+    second: extra_modern_houses_buildings_sheet-removebg-preview_57
+  - first:
+      213: 2025748619030710093
+    second: extra_modern_houses_buildings_sheet-removebg-preview_58
+  - first:
+      213: -5662769985186467771
+    second: extra_modern_houses_buildings_sheet-removebg-preview_59
+  - first:
+      213: 2256164510599806758
+    second: extra_modern_houses_buildings_sheet-removebg-preview_60
+  - first:
+      213: 6016010994454845684
+    second: extra_modern_houses_buildings_sheet-removebg-preview_61
+  - first:
+      213: -3070878953034070237
+    second: extra_modern_houses_buildings_sheet-removebg-preview_62
+  - first:
+      213: -7933702252280340494
+    second: extra_modern_houses_buildings_sheet-removebg-preview_63
+  - first:
+      213: -8815118360558594911
+    second: extra_modern_houses_buildings_sheet-removebg-preview_64
+  - first:
+      213: 805214773043541850
+    second: extra_modern_houses_buildings_sheet-removebg-preview_65
+  - first:
+      213: -6334091279592437011
+    second: extra_modern_houses_buildings_sheet-removebg-preview_66
+  - first:
+      213: -3201034649922829975
+    second: extra_modern_houses_buildings_sheet-removebg-preview_67
+  - first:
+      213: -822773180870254920
+    second: extra_modern_houses_buildings_sheet-removebg-preview_68
+  - first:
+      213: -4686512835208240029
+    second: extra_modern_houses_buildings_sheet-removebg-preview_69
+  - first:
+      213: -6296447818591559638
+    second: extra_modern_houses_buildings_sheet-removebg-preview_70
+  - first:
+      213: -1289631802977930792
+    second: extra_modern_houses_buildings_sheet-removebg-preview_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 371
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb9428885caba630800000000000000
+      internalID: 3939431795306830826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 371
+        width: 49
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07f2d9a6bcb59290800000000000000
+      internalID: -7884188079922940150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 371
+        width: 56
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1756c1c41354bfb0800000000000000
+      internalID: -4632986768041945317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 371
+        width: 61
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9420d2b851a38bcb0800000000000000
+      internalID: -4848061134660631991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 371
+        width: 54
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08dfeb3669502ff0800000000000000
+      internalID: -62952099156076529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 297
+        width: 67
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba74da12d6e681fd0800000000000000
+      internalID: -2371023788815071317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 297
+        width: 80
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3aec346f2598130800000000000000
+      internalID: 3569475397320877019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 354
+        width: 93
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02a5e7922d201050800000000000000
+      internalID: 5769160749262152203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 296
+        width: 49
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1259db79f6db1e620800000000000000
+      internalID: 2801728730185962785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 296
+        width: 48
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176ecf15839978b10800000000000000
+      internalID: 1983722628052739697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 296
+        width: 49
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a75b65a750d400d0800000000000000
+      internalID: -3457409539057690716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 296
+        width: 61
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2729d87ff8c7a55d0800000000000000
+      internalID: -3073006837951524238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 297
+        width: 55
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b453c9d3924df88c0800000000000000
+      internalID: -3994741070861945525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 297
+        width: 91
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4dab037bd5efa280800000000000000
+      internalID: -9029745997163811506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 245
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bacff8758ae9100800000000000000
+      internalID: 116715734389533496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 245
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8682ef6b86bf0b4a0800000000000000
+      internalID: -6579482628423014296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 245
+        width: 68
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677d8d8f36f67a600800000000000000
+      internalID: 479474360505653110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 245
+        width: 73
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb993e80d9ca5bb0800000000000000
+      internalID: -4946419343136547842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 245
+        width: 66
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbca5d9a04c974700800000000000000
+      internalID: 524559683153145023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 151
+        width: 98
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09671b56641873c0800000000000000
+      internalID: -4361713809260844785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 151
+        width: 104
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d248d0369f16e90800000000000000
+      internalID: -7034066939152159480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 202
+        width: 49
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bd24b352476a280800000000000000
+      internalID: -9032404299388101747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 202
+        width: 55
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8e5d845d3fddfc0800000000000000
+      internalID: -3468348040629851922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 204
+        width: 54
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f8b0da48ca59390800000000000000
+      internalID: -7812148292765380805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 202
+        width: 51
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cca31e5b6520da0800000000000000
+      internalID: -5980122016026801136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 202
+        width: 64
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d536d4229bb11500800000000000000
+      internalID: 365279281151358422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 202
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0aa46b692b244fe0800000000000000
+      internalID: -1205791343333037557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 201
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f41e73d2a6c9b570800000000000000
+      internalID: 8483029775764296951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 201
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1192739b7beb9c20800000000000000
+      internalID: 3214421675046244637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 160
+        width: 53
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5033c4ef19c7810800000000000000
+      internalID: 1764445675408524758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 157
+        width: 50
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694a6d2c602ccc9b0800000000000000
+      internalID: -5058454947149470570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 157
+        width: 45
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3987059142a231170800000000000000
+      internalID: 8147902485375252627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 158
+        width: 153
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0606d354ad482a00800000000000000
+      internalID: 731920307624216079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 158
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93da0cf7e00ff2830800000000000000
+      internalID: 4048718535092907321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 158
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7cfcf84f33c6880800000000000000
+      internalID: -8616454861588805708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 110
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d5fd32f7c160eb0800000000000000
+      internalID: -4754081024254714526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 105
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63e4087d6b4bc120800000000000000
+      internalID: 2435122957060989804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 110
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f99da20acd6fedd0800000000000000
+      internalID: -2454622557497878027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 111
+        width: 54
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd59b5bc6d358c20800000000000000
+      internalID: 3208037846685932985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 111
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beee14185b02f2d00800000000000000
+      internalID: 950014010328215275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 111
+        width: 45
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740e527d3b6760270800000000000000
+      internalID: 8216385084964855879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_41
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 111
+        width: 44
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf40cdcbb3b4feea0800000000000000
+      internalID: -5841367471732554500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_42
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 111
+        width: 54
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8932e0806384d89d0800000000000000
+      internalID: -2770478798862408808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_43
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 111
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b304129fa9d41d100800000000000000
+      internalID: 130971192170463291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_44
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 108
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131b58e9ab28113c0800000000000000
+      internalID: -4390584423674433231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_45
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 108
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cacbb6dff9af6a90800000000000000
+      internalID: -7318443953169380670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_46
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 108
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a66764fa7adb7270800000000000000
+      internalID: 8249427364080477865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_47
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 108
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5e06435141b01e0800000000000000
+      internalID: -2230667109126314521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_48
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 64
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ec2854a593aaf00800000000000000
+      internalID: 1128777716485770855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_49
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 62
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f8ea6b87be80a50800000000000000
+      internalID: 6487694166920695679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_50
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 63
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e6c4a7cbc8e86a0800000000000000
+      internalID: -6445059275587031531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_51
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 62
+        width: 55
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c86ce53b9629fe30800000000000000
+      internalID: 4537700547618957509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_52
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 64
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef300cb25cf769980800000000000000
+      internalID: -8532491959187536898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_53
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 64
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3120d08a4c6702a0800000000000000
+      internalID: -6771324447483748038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_54
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 64
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751d4aab0fb025f40800000000000000
+      internalID: 5715644005638000983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_55
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 64
+        width: 49
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a33a074f1536940800000000000000
+      internalID: 5288160497766709886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_56
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 64
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd68fe64e972383d0800000000000000
+      internalID: -3205674949009242404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_57
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18288fd0b52f1f00800000000000000
+      internalID: 1089631076441663515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_58
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 64
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d474099d2a7ec1c10800000000000000
+      internalID: 2025748619030710093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_59
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 64
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540773c73bcc961b0800000000000000
+      internalID: -5662769985186467771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_60
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 64
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ff4213ba18f4f10800000000000000
+      internalID: 2256164510599806758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_61
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 11
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f85351102a2d7350800000000000000
+      internalID: 6016010994454845684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_62
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 11
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3274e28ccdb0265d0800000000000000
+      internalID: -3070878953034070237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_63
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 10
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff1d1b06d3d5e190800000000000000
+      internalID: -7933702252280340494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_64
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 12
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a491e93e886aa580800000000000000
+      internalID: -8815118360558594911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_65
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 9
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a573823e192bc2b00800000000000000
+      internalID: 805214773043541850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_66
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 13
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea4ef86a89c818a0800000000000000
+      internalID: -6334091279592437011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_67
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 10
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96102a912f3a393d0800000000000000
+      internalID: -3201034649922829975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_68
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 13
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be9287b62ce494f0800000000000000
+      internalID: -822773180870254920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_69
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 12
+        width: 61
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364aa16186926feb0800000000000000
+      internalID: -4686512835208240029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_70
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 12
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20211aa1168e98a0800000000000000
+      internalID: -6296447818591559638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: extra_modern_houses_buildings_sheet-removebg-preview_71
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 12
+        width: 70
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1347c35be4a1ee0800000000000000
+      internalID: -1289631802977930792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      extra_modern_houses_buildings_sheet-removebg-preview_0: 3939431795306830826
+      extra_modern_houses_buildings_sheet-removebg-preview_1: -7884188079922940150
+      extra_modern_houses_buildings_sheet-removebg-preview_10: -3457409539057690716
+      extra_modern_houses_buildings_sheet-removebg-preview_11: -3073006837951524238
+      extra_modern_houses_buildings_sheet-removebg-preview_12: -3994741070861945525
+      extra_modern_houses_buildings_sheet-removebg-preview_13: -9029745997163811506
+      extra_modern_houses_buildings_sheet-removebg-preview_14: 116715734389533496
+      extra_modern_houses_buildings_sheet-removebg-preview_15: -6579482628423014296
+      extra_modern_houses_buildings_sheet-removebg-preview_16: 479474360505653110
+      extra_modern_houses_buildings_sheet-removebg-preview_17: -4946419343136547842
+      extra_modern_houses_buildings_sheet-removebg-preview_18: 524559683153145023
+      extra_modern_houses_buildings_sheet-removebg-preview_19: -4361713809260844785
+      extra_modern_houses_buildings_sheet-removebg-preview_2: -4632986768041945317
+      extra_modern_houses_buildings_sheet-removebg-preview_20: -7034066939152159480
+      extra_modern_houses_buildings_sheet-removebg-preview_21: -9032404299388101747
+      extra_modern_houses_buildings_sheet-removebg-preview_22: -3468348040629851922
+      extra_modern_houses_buildings_sheet-removebg-preview_23: -7812148292765380805
+      extra_modern_houses_buildings_sheet-removebg-preview_24: -5980122016026801136
+      extra_modern_houses_buildings_sheet-removebg-preview_25: 365279281151358422
+      extra_modern_houses_buildings_sheet-removebg-preview_26: -1205791343333037557
+      extra_modern_houses_buildings_sheet-removebg-preview_27: 8483029775764296951
+      extra_modern_houses_buildings_sheet-removebg-preview_28: 3214421675046244637
+      extra_modern_houses_buildings_sheet-removebg-preview_29: 1764445675408524758
+      extra_modern_houses_buildings_sheet-removebg-preview_3: -4848061134660631991
+      extra_modern_houses_buildings_sheet-removebg-preview_30: -5058454947149470570
+      extra_modern_houses_buildings_sheet-removebg-preview_31: 8147902485375252627
+      extra_modern_houses_buildings_sheet-removebg-preview_32: 731920307624216079
+      extra_modern_houses_buildings_sheet-removebg-preview_33: 4048718535092907321
+      extra_modern_houses_buildings_sheet-removebg-preview_34: -8616454861588805708
+      extra_modern_houses_buildings_sheet-removebg-preview_35: -4754081024254714526
+      extra_modern_houses_buildings_sheet-removebg-preview_36: 2435122957060989804
+      extra_modern_houses_buildings_sheet-removebg-preview_37: -2454622557497878027
+      extra_modern_houses_buildings_sheet-removebg-preview_38: 3208037846685932985
+      extra_modern_houses_buildings_sheet-removebg-preview_39: 950014010328215275
+      extra_modern_houses_buildings_sheet-removebg-preview_4: -62952099156076529
+      extra_modern_houses_buildings_sheet-removebg-preview_40: 8216385084964855879
+      extra_modern_houses_buildings_sheet-removebg-preview_41: -5841367471732554500
+      extra_modern_houses_buildings_sheet-removebg-preview_42: -2770478798862408808
+      extra_modern_houses_buildings_sheet-removebg-preview_43: 130971192170463291
+      extra_modern_houses_buildings_sheet-removebg-preview_44: -4390584423674433231
+      extra_modern_houses_buildings_sheet-removebg-preview_45: -7318443953169380670
+      extra_modern_houses_buildings_sheet-removebg-preview_46: 8249427364080477865
+      extra_modern_houses_buildings_sheet-removebg-preview_47: -2230667109126314521
+      extra_modern_houses_buildings_sheet-removebg-preview_48: 1128777716485770855
+      extra_modern_houses_buildings_sheet-removebg-preview_49: 6487694166920695679
+      extra_modern_houses_buildings_sheet-removebg-preview_5: -2371023788815071317
+      extra_modern_houses_buildings_sheet-removebg-preview_50: -6445059275587031531
+      extra_modern_houses_buildings_sheet-removebg-preview_51: 4537700547618957509
+      extra_modern_houses_buildings_sheet-removebg-preview_52: -8532491959187536898
+      extra_modern_houses_buildings_sheet-removebg-preview_53: -6771324447483748038
+      extra_modern_houses_buildings_sheet-removebg-preview_54: 5715644005638000983
+      extra_modern_houses_buildings_sheet-removebg-preview_55: 5288160497766709886
+      extra_modern_houses_buildings_sheet-removebg-preview_56: -3205674949009242404
+      extra_modern_houses_buildings_sheet-removebg-preview_57: 1089631076441663515
+      extra_modern_houses_buildings_sheet-removebg-preview_58: 2025748619030710093
+      extra_modern_houses_buildings_sheet-removebg-preview_59: -5662769985186467771
+      extra_modern_houses_buildings_sheet-removebg-preview_6: 3569475397320877019
+      extra_modern_houses_buildings_sheet-removebg-preview_60: 2256164510599806758
+      extra_modern_houses_buildings_sheet-removebg-preview_61: 6016010994454845684
+      extra_modern_houses_buildings_sheet-removebg-preview_62: -3070878953034070237
+      extra_modern_houses_buildings_sheet-removebg-preview_63: -7933702252280340494
+      extra_modern_houses_buildings_sheet-removebg-preview_64: -8815118360558594911
+      extra_modern_houses_buildings_sheet-removebg-preview_65: 805214773043541850
+      extra_modern_houses_buildings_sheet-removebg-preview_66: -6334091279592437011
+      extra_modern_houses_buildings_sheet-removebg-preview_67: -3201034649922829975
+      extra_modern_houses_buildings_sheet-removebg-preview_68: -822773180870254920
+      extra_modern_houses_buildings_sheet-removebg-preview_69: -4686512835208240029
+      extra_modern_houses_buildings_sheet-removebg-preview_7: 5769160749262152203
+      extra_modern_houses_buildings_sheet-removebg-preview_70: -6296447818591559638
+      extra_modern_houses_buildings_sheet-removebg-preview_71: -1289631802977930792
+      extra_modern_houses_buildings_sheet-removebg-preview_8: 2801728730185962785
+      extra_modern_houses_buildings_sheet-removebg-preview_9: 1983722628052739697
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

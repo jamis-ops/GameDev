@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: b80983a3b230f664da53cb3d74b3b338
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2660353032544361955
+    second: Kalesa-removebg-preview_0
+  - first:
+      213: -5403816466613290860
+    second: Kalesa-removebg-preview_1
+  - first:
+      213: 1020369509479939311
+    second: Kalesa-removebg-preview_2
+  - first:
+      213: 5734968682484113479
+    second: Kalesa-removebg-preview_3
+  - first:
+      213: 6427843839102164909
+    second: Kalesa-removebg-preview_4
+  - first:
+      213: -324719776228344760
+    second: Kalesa-removebg-preview_5
+  - first:
+      213: -5212768282521653702
+    second: Kalesa-removebg-preview_6
+  - first:
+      213: 3127102081382085415
+    second: Kalesa-removebg-preview_7
+  - first:
+      213: -3377967949573092553
+    second: Kalesa-removebg-preview_8
+  - first:
+      213: 761192667971320115
+    second: Kalesa-removebg-preview_9
+  - first:
+      213: -8856989715589792403
+    second: Kalesa-removebg-preview_10
+  - first:
+      213: 8113995064557361599
+    second: Kalesa-removebg-preview_11
+  - first:
+      213: -1099589976235609529
+    second: Kalesa-removebg-preview_12
+  - first:
+      213: 8801523317145262589
+    second: Kalesa-removebg-preview_13
+  - first:
+      213: 3759083553864082079
+    second: Kalesa-removebg-preview_14
+  - first:
+      213: 5347672710625888824
+    second: Kalesa-removebg-preview_15
+  - first:
+      213: -5814849756118275657
+    second: Kalesa-removebg-preview_16
+  - first:
+      213: -3753270902871493499
+    second: Kalesa-removebg-preview_17
+  - first:
+      213: 1694590040487747353
+    second: Kalesa-removebg-preview_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 222
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d126f061307841bd0800000000000000
+      internalID: -2660353032544361955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 120
+        width: 163
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498bb14ed89c105b0800000000000000
+      internalID: -5403816466613290860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 120
+        width: 156
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecf038a9a4192e00800000000000000
+      internalID: 1020369509479939311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 120
+        width: 166
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740a47da1a3b69f40800000000000000
+      internalID: 5734968682484113479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 120
+        width: 164
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf1e5d5ae9443950800000000000000
+      internalID: 6427843839102164909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 120
+        width: 171
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c7d5e751d5e7bf0800000000000000
+      internalID: -324719776228344760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 120
+        width: 169
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3eafdf8dd688a7b0800000000000000
+      internalID: -5212768282521653702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 84
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723f92166c2b56b20800000000000000
+      internalID: 3127102081382085415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 6
+        width: 194
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b8a0f0c0c0f11d0800000000000000
+      internalID: -3377967949573092553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 5
+        width: 175
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339ff04d2bc409a00800000000000000
+      internalID: 761192667971320115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 10
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d7bfea7c6a51580800000000000000
+      internalID: -8856989715589792403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 10
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9d63c7583ba9070800000000000000
+      internalID: 8113995064557361599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 10
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74275e31eb87db0f0800000000000000
+      internalID: -1099589976235609529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 10
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9d2c013da452a70800000000000000
+      internalID: 8801523317145262589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 7
+        width: 33
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92e4156392fa2430800000000000000
+      internalID: 3759083553864082079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 7
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a08e34fffb63a40800000000000000
+      internalID: 5347672710625888824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 32
+        width: 109
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9ad4884f08d4fa0800000000000000
+      internalID: -5814849756118275657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 7
+        width: 93
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584f880eff3b9ebc0800000000000000
+      internalID: -3753270902871493499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kalesa-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 7
+        width: 92
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fdf2bd9a4648710800000000000000
+      internalID: 1694590040487747353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kalesa-removebg-preview_0: -2660353032544361955
+      Kalesa-removebg-preview_1: -5403816466613290860
+      Kalesa-removebg-preview_10: -8856989715589792403
+      Kalesa-removebg-preview_11: 8113995064557361599
+      Kalesa-removebg-preview_12: -1099589976235609529
+      Kalesa-removebg-preview_13: 8801523317145262589
+      Kalesa-removebg-preview_14: 3759083553864082079
+      Kalesa-removebg-preview_15: 5347672710625888824
+      Kalesa-removebg-preview_16: -5814849756118275657
+      Kalesa-removebg-preview_17: -3753270902871493499
+      Kalesa-removebg-preview_18: 1694590040487747353
+      Kalesa-removebg-preview_2: 1020369509479939311
+      Kalesa-removebg-preview_3: 5734968682484113479
+      Kalesa-removebg-preview_4: 6427843839102164909
+      Kalesa-removebg-preview_5: -324719776228344760
+      Kalesa-removebg-preview_6: -5212768282521653702
+      Kalesa-removebg-preview_7: 3127102081382085415
+      Kalesa-removebg-preview_8: -3377967949573092553
+      Kalesa-removebg-preview_9: 761192667971320115
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

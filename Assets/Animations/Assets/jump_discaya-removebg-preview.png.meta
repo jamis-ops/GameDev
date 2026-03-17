@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: b3a0a6e490beabd49876632d35ccede8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5268757889389944858
+    second: jump_discaya-removebg-preview_0
+  - first:
+      213: -4738651777281054895
+    second: jump_discaya-removebg-preview_1
+  - first:
+      213: 1876822262415805672
+    second: jump_discaya-removebg-preview_2
+  - first:
+      213: 1038559375487872761
+    second: jump_discaya-removebg-preview_3
+  - first:
+      213: -8081064067619456723
+    second: jump_discaya-removebg-preview_4
+  - first:
+      213: 4985287460087284325
+    second: jump_discaya-removebg-preview_5
+  - first:
+      213: -7905697700981015618
+    second: jump_discaya-removebg-preview_6
+  - first:
+      213: -51421477176020504
+    second: jump_discaya-removebg-preview_7
+  - first:
+      213: 325444412623080902
+    second: jump_discaya-removebg-preview_8
+  - first:
+      213: 4835821864757161006
+    second: jump_discaya-removebg-preview_9
+  - first:
+      213: -6430352788022940006
+    second: jump_discaya-removebg-preview_10
+  - first:
+      213: 9019586304404688919
+    second: jump_discaya-removebg-preview_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 255
+        width: 52
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10ef94a2636e1940800000000000000
+      internalID: 5268757889389944858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 255
+        width: 52
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157a3e4a05dec3eb0800000000000000
+      internalID: -4738651777281054895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 255
+        width: 51
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecc6d167efcb0a10800000000000000
+      internalID: 1876822262415805672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 255
+        width: 50
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe2b1edf34b96e00800000000000000
+      internalID: 1038559375487872761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 131
+        width: 54
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d297e5abb0b4adf80800000000000000
+      internalID: -8081064067619456723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 131
+        width: 57
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56246b1288c4f2540800000000000000
+      internalID: 4985287460087284325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 131
+        width: 59
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb776fb3d1594290800000000000000
+      internalID: -7905697700981015618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 131
+        width: 57
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1f81f5070594ff0800000000000000
+      internalID: -51421477176020504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 13
+        width: 54
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdc88018f5348400800000000000000
+      internalID: 325444412623080902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 19
+        width: 61
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ceaed5d5a4c1340800000000000000
+      internalID: 4835821864757161006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 38
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e2371753cc2c6a0800000000000000
+      internalID: -6430352788022940006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jump_discaya-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 13
+        width: 66
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710150fb4f10c2d70800000000000000
+      internalID: 9019586304404688919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jump_discaya-removebg-preview_0: 5268757889389944858
+      jump_discaya-removebg-preview_1: -4738651777281054895
+      jump_discaya-removebg-preview_10: -6430352788022940006
+      jump_discaya-removebg-preview_11: 9019586304404688919
+      jump_discaya-removebg-preview_2: 1876822262415805672
+      jump_discaya-removebg-preview_3: 1038559375487872761
+      jump_discaya-removebg-preview_4: -8081064067619456723
+      jump_discaya-removebg-preview_5: 4985287460087284325
+      jump_discaya-removebg-preview_6: -7905697700981015618
+      jump_discaya-removebg-preview_7: -51421477176020504
+      jump_discaya-removebg-preview_8: 325444412623080902
+      jump_discaya-removebg-preview_9: 4835821864757161006
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
