@@ -10,6 +10,13 @@ public class GameOverButtons : MonoBehaviour
     public void TryAgain()
     {
         Time.timeScale = 1f;
+
+        // ✅ RESET TIMER BEFORE RELOAD
+        if (ScoreManager.instance != null)
+        {
+            ScoreManager.instance.ResetTimer();
+        }
+
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
@@ -24,6 +31,12 @@ public class GameOverButtons : MonoBehaviour
     public void NextLevel()
     {
         Time.timeScale = 1f;
+
+        // ✅ RESET TIMER BEFORE NEXT LEVEL
+        if (ScoreManager.instance != null)
+        {
+            ScoreManager.instance.ResetTimer();
+        }
 
         if (SceneExistsInBuild(nextSceneName))
         {

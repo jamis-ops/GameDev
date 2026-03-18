@@ -1,102 +1,100 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UI;
+using TMPro;
 using System.Collections;
 
 public class ExitDoorController : MonoBehaviour
 {
-    [Header("Next Level Settings")]
     public string nextLevelSceneName;
 
-    [Header("Finish UI")]
     public GameObject finishImageUI;
+    public TextMeshProUGUI scoreText;
 
-    [Header("Fade Settings")]
     public float fadeDuration = 1f;
 
     private bool hasTriggered = false;
-    private Image finishImage;
+    private CanvasGroup finishCanvasGroup;
+
+    private float capturedFinalScore = 0f;
 
     void Start()
     {
         if (finishImageUI != null)
         {
+            finishCanvasGroup = finishImageUI.GetComponent<CanvasGroup>();
+
+            if (finishCanvasGroup == null)
+                finishCanvasGroup = finishImageUI.AddComponent<CanvasGroup>();
+
+            finishCanvasGroup.alpha = 0f;
             finishImageUI.SetActive(false);
-
-            finishImage = finishImageUI.GetComponent<Image>();
-            if (finishImage != null)
-            {
-                Color c = finishImage.color;
-                c.a = 0f;
-                finishImage.color = c;
-            }
-        }
-
-        // Reset timer at start
-        if (ScoreManager.instance != null)
-        {
-            ScoreManager.instance.ResetTimer();
         }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (!hasTriggered && collision.CompareTag("Player"))
+        if (hasTriggered) return;
+
+        if (collision.CompareTag("Player"))
         {
             hasTriggered = true;
 
-            // 🔥 Stop gameplay
             EnemyChase.gameFinished = true;
             DiscayaWalk.isFinished = true;
 
-            // Stop live timer
             if (ScoreManager.instance != null)
             {
+                capturedFinalScore = ScoreManager.instance.timer;
                 ScoreManager.instance.StopTimer();
-                Debug.Log("Final Time: " + ScoreManager.instance.GetFormattedTime());
             }
 
-            StartCoroutine(ShowFinish());
+            StartCoroutine(ShowFinishUI());
         }
     }
 
-    IEnumerator ShowFinish()
+    IEnumerator ShowFinishUI()
     {
-        if (finishImageUI != null)
-        {
-            finishImageUI.SetActive(true);
+        finishImageUI.SetActive(true);
+        yield return null;
 
-            float timer = 0f;
-            while (timer < fadeDuration)
+        int minutes = Mathf.FloorToInt(capturedFinalScore / 60f);
+        int seconds = Mathf.FloorToInt(capturedFinalScore % 60f);
+
+        string finalFormatted = string.Format("{0:00}:{1:00}", minutes, seconds);
+
+        if (scoreText != null)
+        {
+            scoreText.text = "Score: " + finalFormatted;
+
+            Color c = scoreText.color;
+            c.a = 0f;
+            scoreText.color = c;
+        }
+
+        float t = 0f;
+
+        while (t < fadeDuration)
+        {
+            t += Time.deltaTime;
+            float alpha = Mathf.Clamp01(t / fadeDuration);
+
+            if (finishCanvasGroup != null)
+                finishCanvasGroup.alpha = alpha;
+
+            if (scoreText != null)
             {
-                timer += Time.deltaTime;
-                if (finishImage != null)
-                {
-                    Color c = finishImage.color;
-                    c.a = Mathf.Lerp(0, 1, timer / fadeDuration);
-                    finishImage.color = c;
-                }
-                yield return null;
+                Color c = scoreText.color;
+                c.a = alpha;
+                scoreText.color = c;
             }
-        }
 
-        if (GameAudioManager.instance != null)
-        {
-            GameAudioManager.instance.StopMusic();
+            yield return null;
         }
-
-        Time.timeScale = 0f;
 
         if (!string.IsNullOrEmpty(nextLevelSceneName))
         {
-            StartCoroutine(LoadNextLevelAfterDelay(2f));
+            yield return new WaitForSeconds(2f);
+            SceneManager.LoadScene(nextLevelSceneName);
         }
-    }
-
-    IEnumerator LoadNextLevelAfterDelay(float delay)
-    {
-        yield return new WaitForSecondsRealtime(delay);
-        Time.timeScale = 1f;
-        SceneManager.LoadScene(nextLevelSceneName);
     }
 }
