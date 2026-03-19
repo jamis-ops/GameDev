@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: a64bf6e61fc523e4e954f66f30f1e803
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8742530089915528060
+    second: Level2Obstacle-removebg-preview_0
+  - first:
+      213: 5436843223952128599
+    second: Level2Obstacle-removebg-preview_1
+  - first:
+      213: 5929817170379933704
+    second: Level2Obstacle-removebg-preview_2
+  - first:
+      213: 6999098746042476099
+    second: Level2Obstacle-removebg-preview_3
+  - first:
+      213: 214030968278263858
+    second: Level2Obstacle-removebg-preview_4
+  - first:
+      213: -3082465972020064849
+    second: Level2Obstacle-removebg-preview_5
+  - first:
+      213: -7378201223559853287
+    second: Level2Obstacle-removebg-preview_6
+  - first:
+      213: 7294230438310832398
+    second: Level2Obstacle-removebg-preview_7
+  - first:
+      213: -7472024984992354543
+    second: Level2Obstacle-removebg-preview_8
+  - first:
+      213: 8064879203035704356
+    second: Level2Obstacle-removebg-preview_9
+  - first:
+      213: 7747355080941296717
+    second: Level2Obstacle-removebg-preview_10
+  - first:
+      213: 4040740644125350240
+    second: Level2Obstacle-removebg-preview_11
+  - first:
+      213: -7174982552144341089
+    second: Level2Obstacle-removebg-preview_12
+  - first:
+      213: -5202355505422524758
+    second: Level2Obstacle-removebg-preview_13
+  - first:
+      213: 8782544842887990886
+    second: Level2Obstacle-removebg-preview_14
+  - first:
+      213: 6860640243667071861
+    second: Level2Obstacle-removebg-preview_15
+  - first:
+      213: -7116302516537089827
+    second: Level2Obstacle-removebg-preview_16
+  - first:
+      213: -8833170774699223944
+    second: Level2Obstacle-removebg-preview_17
+  - first:
+      213: 765070026603701340
+    second: Level2Obstacle-removebg-preview_18
+  - first:
+      213: 6566985897419237410
+    second: Level2Obstacle-removebg-preview_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 161
+        width: 188
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ccb60043b4ca680800000000000000
+      internalID: -8742530089915528060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 110
+        width: 131
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75af7274b1c837b40800000000000000
+      internalID: 5436843223952128599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 108
+        width: 142
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80802878c41fa4250800000000000000
+      internalID: 5929817170379933704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 113
+        width: 101
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3466eb90a3bc12160800000000000000
+      internalID: 6999098746042476099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 110
+        width: 150
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238a82b180468f200800000000000000
+      internalID: 214030968278263858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 180
+        width: 56
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadc381b781e835d0800000000000000
+      internalID: -3082465972020064849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 112
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bcc5c141d5b9990800000000000000
+      internalID: -7378201223559853287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 108
+        width: 106
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09eb59efef4a3560800000000000000
+      internalID: 7294230438310832398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 111
+        width: 128
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fefa85dd80e4890800000000000000
+      internalID: -7472024984992354543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 60
+        width: 155
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ce065d7e43cef60800000000000000
+      internalID: 8064879203035704356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 65
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cd25c1662248b60800000000000000
+      internalID: 7747355080941296717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 68
+        width: 51
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06913920538931830800000000000000
+      internalID: 4040740644125350240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 9
+        width: 159
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f979fcd22675d6c90800000000000000
+      internalID: -7174982552144341089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 5
+        width: 95
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae1ef72b358dc7b0800000000000000
+      internalID: -5202355505422524758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 2
+        width: 110
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e0740b00ed1e970800000000000000
+      internalID: 8782544842887990886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 5
+        width: 93
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573768fc3f3e53f50800000000000000
+      internalID: 6860640243667071861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 5
+        width: 150
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0a693a090dd3d90800000000000000
+      internalID: -7116302516537089827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 10
+        width: 139
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874d0b50bf54a6580800000000000000
+      internalID: -8833170774699223944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 10
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54230cb2231e9a00800000000000000
+      internalID: 765070026603701340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level2Obstacle-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 10
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2286cac51ee922b50800000000000000
+      internalID: 6566985897419237410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Level2Obstacle-removebg-preview_0: -8742530089915528060
+      Level2Obstacle-removebg-preview_1: 5436843223952128599
+      Level2Obstacle-removebg-preview_10: 7747355080941296717
+      Level2Obstacle-removebg-preview_11: 4040740644125350240
+      Level2Obstacle-removebg-preview_12: -7174982552144341089
+      Level2Obstacle-removebg-preview_13: -5202355505422524758
+      Level2Obstacle-removebg-preview_14: 8782544842887990886
+      Level2Obstacle-removebg-preview_15: 6860640243667071861
+      Level2Obstacle-removebg-preview_16: -7116302516537089827
+      Level2Obstacle-removebg-preview_17: -8833170774699223944
+      Level2Obstacle-removebg-preview_18: 765070026603701340
+      Level2Obstacle-removebg-preview_19: 6566985897419237410
+      Level2Obstacle-removebg-preview_2: 5929817170379933704
+      Level2Obstacle-removebg-preview_3: 6999098746042476099
+      Level2Obstacle-removebg-preview_4: 214030968278263858
+      Level2Obstacle-removebg-preview_5: -3082465972020064849
+      Level2Obstacle-removebg-preview_6: -7378201223559853287
+      Level2Obstacle-removebg-preview_7: 7294230438310832398
+      Level2Obstacle-removebg-preview_8: -7472024984992354543
+      Level2Obstacle-removebg-preview_9: 8064879203035704356
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
