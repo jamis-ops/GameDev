@@ -9,6 +9,10 @@ public class DiscayaWalk : MonoBehaviour
     public float runSpeed = 10f;
     public float jumpForce = 7f;
 
+    [Header("Slime Slow Settings")]
+    public float slimeWalkSpeed = 2f;
+    public float slimeRunSpeed = 4f;
+
     [Header("Ground Detection")]
     public Transform groundCheck;
     public float checkRadius = 0.2f;
@@ -19,6 +23,7 @@ public class DiscayaWalk : MonoBehaviour
     private float horizontalInput;
     private bool isGrounded;
     private bool isRunning;
+    private bool isSlowed = false;
 
     void Start()
     {
@@ -68,9 +73,21 @@ public class DiscayaWalk : MonoBehaviour
         // 🔥 STOP MOVEMENT WHEN FINISHED
         if (isFinished) return;
 
-        float currentSpeed = isRunning ? runSpeed : walkSpeed;
+        float currentWalkSpeed = isSlowed ? slimeWalkSpeed : walkSpeed;
+        float currentRunSpeed = isSlowed ? slimeRunSpeed : runSpeed;
+        float currentSpeed = isRunning ? currentRunSpeed : currentWalkSpeed;
 
         rb.linearVelocity = new Vector2(horizontalInput * currentSpeed, rb.linearVelocity.y);
+    }
+
+    public void ApplySlimeSlow()
+    {
+        isSlowed = true;
+    }
+
+    public void RemoveSlimeSlow()
+    {
+        isSlowed = false;
     }
 
     void OnDrawGizmosSelected()

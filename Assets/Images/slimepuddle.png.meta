@@ -1,0 +1,566 @@
+fileFormatVersion: 2
+guid: 2b595e288e326e2428e03b302716c9ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 139933459253915203
+    second: slimepuddle_0
+  - first:
+      213: -8671984209291061543
+    second: slimepuddle_1
+  - first:
+      213: -3052509049979554220
+    second: slimepuddle_2
+  - first:
+      213: -8341653710406527960
+    second: slimepuddle_3
+  - first:
+      213: -975770317036021914
+    second: slimepuddle_4
+  - first:
+      213: 4282052104055929179
+    second: slimepuddle_5
+  - first:
+      213: -1406511757468942189
+    second: slimepuddle_6
+  - first:
+      213: -8670971803575474647
+    second: slimepuddle_7
+  - first:
+      213: -8009987583462275081
+    second: slimepuddle_8
+  - first:
+      213: -6671868781057865575
+    second: slimepuddle_9
+  - first:
+      213: -484932870287330742
+    second: slimepuddle_10
+  - first:
+      213: 5235326821029678
+    second: slimepuddle_11
+  - first:
+      213: -4023171105492093062
+    second: slimepuddle_12
+  - first:
+      213: 5997063747556374517
+    second: slimepuddle_13
+  - first:
+      213: 8726952113298476443
+    second: slimepuddle_14
+  - first:
+      213: 4712735276827118253
+    second: slimepuddle_15
+  - first:
+      213: 3907186656824880412
+    second: slimepuddle_16
+  - first:
+      213: -1925565073364133494
+    second: slimepuddle_17
+  - first:
+      213: 7156117624706428190
+    second: slimepuddle_18
+  - first:
+      213: 1923131155280225152
+    second: slimepuddle_19
+  - first:
+      213: 6428974218160164548
+    second: slimepuddle_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: slimepuddle_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 825
+        width: 206
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e65036db421f100800000000000000
+      internalID: 139933459253915203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_1
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 831
+        width: 228
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6d86bce4ce6a780800000000000000
+      internalID: -8671984209291061543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_2
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 831
+        width: 208
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456bd42213f43a5d0800000000000000
+      internalID: -3052509049979554220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_3
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 835
+        width: 225
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82456e7752e7c3c80800000000000000
+      internalID: -8341653710406527960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_5
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 622
+        width: 215
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59b7fb83b7ec6b30800000000000000
+      internalID: 4282052104055929179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_7
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 632
+        width: 208
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926a47ed5158aa780800000000000000
+      internalID: -8670971803575474647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_9
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 627
+        width: 203
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998070551b2c863a0800000000000000
+      internalID: -6671868781057865575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_10
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 624
+        width: 230
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42fc9eaf1c2549f0800000000000000
+      internalID: -484932870287330742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_12
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 438
+        width: 214
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77378af133da28c0800000000000000
+      internalID: -4023171105492093062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_13
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 436
+        width: 206
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7787064b9d93350800000000000000
+      internalID: 5997063747556374517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_14
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 433
+        width: 218
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d000da5bc5c1970800000000000000
+      internalID: 8726952113298476443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_16
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 431
+        width: 223
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d613f209d193630800000000000000
+      internalID: 3907186656824880412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_17
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 244
+        width: 229
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a895b3294c40745e0800000000000000
+      internalID: -1925565073364133494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_18
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 241
+        width: 216
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1de98f9013af4360800000000000000
+      internalID: 7156117624706428190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_19
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 236
+        width: 220
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083e6f6b89550ba10800000000000000
+      internalID: 1923131155280225152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slimepuddle_20
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 236
+        width: 214
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cec49f3dfd483950800000000000000
+      internalID: 6428974218160164548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bf85d62403f8f5c47a90c8cb35e99687
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      slimepuddle_0: 139933459253915203
+      slimepuddle_1: -8671984209291061543
+      slimepuddle_10: -484932870287330742
+      slimepuddle_11: 5235326821029678
+      slimepuddle_12: -4023171105492093062
+      slimepuddle_13: 5997063747556374517
+      slimepuddle_14: 8726952113298476443
+      slimepuddle_15: 4712735276827118253
+      slimepuddle_16: 3907186656824880412
+      slimepuddle_17: -1925565073364133494
+      slimepuddle_18: 7156117624706428190
+      slimepuddle_19: 1923131155280225152
+      slimepuddle_2: -3052509049979554220
+      slimepuddle_20: 6428974218160164548
+      slimepuddle_3: -8341653710406527960
+      slimepuddle_4: -975770317036021914
+      slimepuddle_5: 4282052104055929179
+      slimepuddle_6: -1406511757468942189
+      slimepuddle_7: -8670971803575474647
+      slimepuddle_8: -8009987583462275081
+      slimepuddle_9: -6671868781057865575
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

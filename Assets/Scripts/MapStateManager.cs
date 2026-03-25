@@ -7,9 +7,34 @@ public class MapStateManager : MonoBehaviour
     public GameObject mapState2;
     public GameObject mapState3;
 
+    private const string HighestUnlockedLevelKey = "HighestUnlockedLevel";
+
+    private void Awake()
+    {
+        // Make sure default progress exists
+        if (!PlayerPrefs.HasKey(HighestUnlockedLevelKey))
+        {
+            PlayerPrefs.SetInt(HighestUnlockedLevelKey, 1);
+            PlayerPrefs.Save();
+        }
+    }
+
     private void Start()
     {
-        int highestUnlockedLevel = PlayerPrefs.GetInt("HighestUnlockedLevel", 1);
+        RefreshMap();
+    }
+
+    private void OnEnable()
+    {
+        RefreshMap();
+    }
+
+    public void RefreshMap()
+    {
+        int highestUnlockedLevel = PlayerPrefs.GetInt(HighestUnlockedLevelKey, 1);
+
+        Debug.Log("MapScene HighestUnlockedLevel: " + highestUnlockedLevel);
+
         ShowCorrectMap(highestUnlockedLevel);
     }
 
@@ -29,6 +54,7 @@ public class MapStateManager : MonoBehaviour
         }
         else
         {
+            // highestUnlockedLevel 3 or more
             if (mapState3 != null) mapState3.SetActive(true);
         }
     }

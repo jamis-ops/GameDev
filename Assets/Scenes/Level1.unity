@@ -5913,6 +5913,10 @@ PrefabInstance:
       propertyPath: finishImageUI
       value: 
       objectReference: {fileID: 244267232}
+    - target: {fileID: 7927378927117122616, guid: 29aa409519c343e4caed1d0adcd16c76, type: 3}
+      propertyPath: nextLevelSceneName
+      value: Level 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

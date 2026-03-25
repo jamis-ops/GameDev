@@ -38,6 +38,7 @@ public class GameOverButtons : MonoBehaviour
         else
         {
             Debug.LogError("GameOverButtons: Invalid LastCompletedLevel value: " + completedLevel);
+            LoadSceneIfExists(level1SceneName);
         }
     }
 
@@ -47,7 +48,6 @@ public class GameOverButtons : MonoBehaviour
         Application.Quit();
     }
 
-    // This now means:
     // Unlock the next level, then return to the map
     public void NextLevel()
     {
