@@ -14,11 +14,19 @@ public class DiscayaWalk : MonoBehaviour
     public float checkRadius = 0.2f;
     public LayerMask groundLayer;
 
+    [Header("Sound Effects")]
+    public AudioSource audioSource;
+    public AudioClip jumpSound;
+
+    [Header("Death Settings")]
+    public float fallThreshold = -10f;
+
     private Rigidbody2D rb;
     private Animator anim;
     private float horizontalInput;
     private bool isGrounded;
     private bool isRunning;
+    private bool isDead = false; // Prevents multiple game over calls
 
     void Start()
     {
@@ -33,10 +41,16 @@ public class DiscayaWalk : MonoBehaviour
     void Update()
     {
         // 🔥 STOP PLAYER WHEN FINISHED
-        if (isFinished)
+        if (isFinished || isDead)
         {
             rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
             return;
+        }
+
+        // --- DEATH CHECK: FALLING ---
+        if (transform.position.y < fallThreshold)
+        {
+            PlayerDies();
         }
 
         horizontalInput = Input.GetAxisRaw("Horizontal");
@@ -48,6 +62,12 @@ public class DiscayaWalk : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+
+            if (audioSource != null && jumpSound != null)
+            {
+                audioSource.PlayOneShot(jumpSound);
+
+            }
         }
 
         if (horizontalInput > 0)
@@ -71,6 +91,27 @@ public class DiscayaWalk : MonoBehaviour
         float currentSpeed = isRunning ? runSpeed : walkSpeed;
 
         rb.linearVelocity = new Vector2(horizontalInput * currentSpeed, rb.linearVelocity.y);
+    }
+
+    // --- DEATH CHECK: COLLISION ---
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Obstacle") || collision.gameObject.CompareTag("Enemy"))
+        {
+            PlayerDies();
+        }
+    }
+
+    void PlayerDies()
+    {
+        if (isDead) return;
+        isDead = true;
+
+        GameOverManager manager = FindObjectOfType<GameOverManager>();
+        if (manager != null)
+        {
+            manager.TriggerGameOver();
+        }
     }
 
     void OnDrawGizmosSelected()
