@@ -10,18 +10,18 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Enemy
   - Water
   - UI
   - Ground
   - Obstacle
   - Environment
   - Buttons
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Bridge
+  - EnemyFloor
+  - Player
+  - Jeep
+  - Bullet
   - 
   - 
   - 

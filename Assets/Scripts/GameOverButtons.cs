@@ -21,34 +21,17 @@ public class GameOverButtons : MonoBehaviour
             ScoreManager.instance.ResetTimer();
         }
 
-        int completedLevel = PlayerPrefs.GetInt("LastCompletedLevel", 1);
-
-        if (completedLevel == 1)
-        {
-            LoadSceneIfExists(level1SceneName);
-        }
-        else if (completedLevel == 2)
-        {
-            LoadSceneIfExists(level2SceneName);
-        }
-        else if (completedLevel == 3)
-        {
-            LoadSceneIfExists(level3SceneName);
-        }
-        else
-        {
-            Debug.LogError("GameOverButtons: Invalid LastCompletedLevel value: " + completedLevel);
-            LoadSceneIfExists(level1SceneName);
-        }
+        string currentScene = SceneManager.GetActiveScene().name;
+        LoadSceneIfExists(currentScene);
     }
 
     public void GiveUp()
     {
+        Time.timeScale = 1f;
         Debug.Log("Player Gave Up");
         Application.Quit();
     }
 
-    // Unlock the next level, then return to the map
     public void NextLevel()
     {
         Time.timeScale = 1f;

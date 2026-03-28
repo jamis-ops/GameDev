@@ -13,13 +13,13 @@ public class LightningObstacle : MonoBehaviour
     public Animator lightningAnimator;
 
     [Header("Game Over")]
-    public GameObject gameOverUI; // Assign your Game Over panel here in Inspector
+    public GameManager gameManager;
 
     private bool isActive;
     private float timer;
     private bool hasTriggeredGameOver = false;
 
-    void Start()
+    private void Start()
     {
         if (lightningCollider == null)
         {
@@ -31,21 +31,33 @@ public class LightningObstacle : MonoBehaviour
             lightningRenderer = GetComponent<SpriteRenderer>();
         }
 
+        if (lightningAnimator == null)
+        {
+            lightningAnimator = GetComponent<Animator>();
+        }
+
+        if (gameManager == null)
+        {
+            gameManager = FindFirstObjectByType<GameManager>();
+        }
+
+        if (gameManager == null)
+        {
+            Debug.LogError("[LightningObstacle] No GameManager found in the scene.");
+        }
+
         isActive = startActive;
         timer = isActive ? activeTime : inactiveTime;
 
         ApplyLightningState();
-
-        // Make sure Game Over UI is hidden at start
-        if (gameOverUI != null)
-        {
-            gameOverUI.SetActive(false);
-        }
     }
 
-    void Update()
+    private void Update()
     {
         if (Time.timeScale == 0f)
+            return;
+
+        if (hasTriggeredGameOver)
             return;
 
         timer -= Time.deltaTime;
@@ -85,24 +97,47 @@ public class LightningObstacle : MonoBehaviour
         {
             hasTriggeredGameOver = true;
 
-            Debug.Log("Player hit by lightning!");
+            Debug.Log("[LightningObstacle] Player hit by lightning!");
 
             if (ScoreManager.instance != null)
             {
                 ScoreManager.instance.ResetTimer();
             }
 
-            // Stop the game
-            Time.timeScale = 0f;
-
-            // Show Game Over UI if assigned
-            if (gameOverUI != null)
+            if (gameManager != null)
             {
-                gameOverUI.SetActive(true);
+                gameManager.GameOver();
             }
             else
             {
-                Debug.LogWarning("LightningObstacle: No Game Over UI assigned.");
+                Debug.LogError("[LightningObstacle] GameManager is missing.");
+            }
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (!isActive || hasTriggeredGameOver)
+            return;
+
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            hasTriggeredGameOver = true;
+
+            Debug.Log("[LightningObstacle] Player collided with lightning!");
+
+            if (ScoreManager.instance != null)
+            {
+                ScoreManager.instance.ResetTimer();
+            }
+
+            if (gameManager != null)
+            {
+                gameManager.GameOver();
+            }
+            else
+            {
+                Debug.LogError("[LightningObstacle] GameManager is missing.");
             }
         }
     }

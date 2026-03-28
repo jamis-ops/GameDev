@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: b91eab6206c0b994bb806d49431c4033
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6531285156484283195
+    second: helicopter (2)_0
+  - first:
+      213: 8347870266544327561
+    second: helicopter (2)_1
+  - first:
+      213: 2188273262002700597
+    second: helicopter (2)_2
+  - first:
+      213: -3499090259376486255
+    second: helicopter (2)_3
+  - first:
+      213: -6807793472530098547
+    second: helicopter (2)_4
+  - first:
+      213: 3483289692321543602
+    second: helicopter (2)_5
+  - first:
+      213: 8100273656475052679
+    second: helicopter (2)_6
+  - first:
+      213: 9041421006937156677
+    second: helicopter (2)_7
+  - first:
+      213: -5835165069516795819
+    second: helicopter (2)_8
+  - first:
+      213: 6252356317257693054
+    second: helicopter (2)_9
+  - first:
+      213: -5729275659365315750
+    second: helicopter (2)_10
+  - first:
+      213: 5457551633956575557
+    second: helicopter (2)_11
+  - first:
+      213: 7436257416271739305
+    second: helicopter (2)_12
+  - first:
+      213: -1988831372842284291
+    second: helicopter (2)_13
+  - first:
+      213: 8529315903716210483
+    second: helicopter (2)_14
+  - first:
+      213: -1158210225236327775
+    second: helicopter (2)_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: helicopter (2)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 321
+        width: 143
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bf60fde39c3aa50800000000000000
+      internalID: 6531285156484283195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_1
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 321
+        width: 151
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b8b6c47c799d370800000000000000
+      internalID: 8347870266544327561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_2
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 321
+        width: 149
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531082510fe4e5e10800000000000000
+      internalID: 2188273262002700597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_3
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 322
+        width: 146
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198c5d4b2fbb07fc0800000000000000
+      internalID: -3499090259376486255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_4
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 219
+        width: 139
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86de9de7ebd581a0800000000000000
+      internalID: -6807793472530098547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_5
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 219
+        width: 150
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5fa981581275030800000000000000
+      internalID: 3483289692321543602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_6
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 219
+        width: 148
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a66a539f3f96070800000000000000
+      internalID: 8100273656475052679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_7
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 219
+        width: 145
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c6e379084997d70800000000000000
+      internalID: 9041421006937156677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 117
+        width: 145
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5501fa90944550fa0800000000000000
+      internalID: -5835165069516795819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_9
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 117
+        width: 148
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e777053b1f4d4c650800000000000000
+      internalID: 6252356317257693054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_10
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 117
+        width: 150
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b0d3f84268d70b0800000000000000
+      internalID: -5729275659365315750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_11
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 118
+        width: 148
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5499555bb4e1dbb40800000000000000
+      internalID: 5457551633956575557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 15
+        width: 143
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9bd3b98b4e23760800000000000000
+      internalID: 7436257416271739305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_13
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 15
+        width: 148
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa459757604664e0800000000000000
+      internalID: -1988831372842284291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_14
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 15
+        width: 149
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337381acf973e5670800000000000000
+      internalID: 8529315903716210483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: helicopter (2)_15
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 15
+        width: 146
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a24095cfe53defe0800000000000000
+      internalID: -1158210225236327775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      helicopter (2)_0: 6531285156484283195
+      helicopter (2)_1: 8347870266544327561
+      helicopter (2)_10: -5729275659365315750
+      helicopter (2)_11: 5457551633956575557
+      helicopter (2)_12: 7436257416271739305
+      helicopter (2)_13: -1988831372842284291
+      helicopter (2)_14: 8529315903716210483
+      helicopter (2)_15: -1158210225236327775
+      helicopter (2)_2: 2188273262002700597
+      helicopter (2)_3: -3499090259376486255
+      helicopter (2)_4: -6807793472530098547
+      helicopter (2)_5: 3483289692321543602
+      helicopter (2)_6: 8100273656475052679
+      helicopter (2)_7: 9041421006937156677
+      helicopter (2)_8: -5835165069516795819
+      helicopter (2)_9: 6252356317257693054
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

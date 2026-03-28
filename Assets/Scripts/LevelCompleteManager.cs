@@ -1,3 +1,4 @@
+// Assets/Scripts/LevelCompleteManager.cs
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -9,31 +10,59 @@ public class LevelCompleteManager : MonoBehaviour
     [Header("Finish Scene Name")]
     public string finishSceneName = "FinishScene";
 
-    private const string HighestUnlockedLevelKey = "HighestUnlockedLevel";
-    private const string LastCompletedLevelKey = "LastCompletedLevel";
-
+    /// <summary>
+    /// Existing behavior: saves progress and then loads <see cref="finishSceneName"/>.
+    /// </summary>
     public void CompleteLevel()
     {
-        // Save the level that was completed
-        PlayerPrefs.SetInt(LastCompletedLevelKey, currentLevel);
+        SaveCompletionProgress();
 
-        // Read current highest unlocked level
-        int highestUnlockedLevel = PlayerPrefs.GetInt(HighestUnlockedLevelKey, 1);
+        if (!string.IsNullOrEmpty(finishSceneName))
+        {
+            SceneManager.LoadScene(finishSceneName);
+        }
+        else
+        {
+            Debug.LogWarning("[LevelCompleteManager] finishSceneName is empty; not loading a finish scene.");
+        }
+    }
+
+    /// <summary>
+    /// Saves progress without loading any scene.
+    /// Useful when your level completion UI returns to the map from the level scene.
+    /// </summary>
+    public void SaveCompletionProgress()
+    {
+        if (currentLevel < 1)
+        {
+            Debug.LogError("[LevelCompleteManager] currentLevel is invalid: " + currentLevel + ". Clamping to 1.");
+            currentLevel = 1;
+        }
+
+        int highestUnlockedLevelBefore = PlayerPrefs.GetInt(ProgressKeys.HighestUnlockedLevel, 1);
+
+        // Save the level that was completed
+        PlayerPrefs.SetInt(ProgressKeys.LastCompletedLevel, currentLevel);
 
         // Unlock the next level
         int nextLevelToUnlock = currentLevel + 1;
 
         // Only update if the next level is higher than current saved value
-        if (nextLevelToUnlock > highestUnlockedLevel)
+        if (nextLevelToUnlock > highestUnlockedLevelBefore)
         {
-            PlayerPrefs.SetInt(HighestUnlockedLevelKey, nextLevelToUnlock);
+            PlayerPrefs.SetInt(ProgressKeys.HighestUnlockedLevel, nextLevelToUnlock);
         }
 
         PlayerPrefs.Save();
 
-        Debug.Log("Completed Level: " + currentLevel);
-        Debug.Log("New HighestUnlockedLevel: " + PlayerPrefs.GetInt(HighestUnlockedLevelKey));
+        int highestUnlockedLevelAfter = PlayerPrefs.GetInt(ProgressKeys.HighestUnlockedLevel, 1);
+        int lastCompletedAfter = PlayerPrefs.GetInt(ProgressKeys.LastCompletedLevel, 1);
 
-        SceneManager.LoadScene(finishSceneName);
+        Debug.Log("[LevelCompleteManager] SaveCompletionProgress()");
+        Debug.Log("[LevelCompleteManager] currentLevel=" + currentLevel);
+        Debug.Log("[LevelCompleteManager] highestUnlockedLevelBefore=" + highestUnlockedLevelBefore);
+        Debug.Log("[LevelCompleteManager] nextLevelToUnlock=" + nextLevelToUnlock);
+        Debug.Log("[LevelCompleteManager] highestUnlockedLevelAfter=" + highestUnlockedLevelAfter);
+        Debug.Log("[LevelCompleteManager] lastCompletedLevelAfter=" + lastCompletedAfter);
     }
 }

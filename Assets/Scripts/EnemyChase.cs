@@ -1,9 +1,8 @@
 using UnityEngine;
-using System.Collections;
 
 public class EnemyChase : MonoBehaviour
 {
-    public static bool gameFinished = false; // 🔥 ADD THIS
+    public static bool gameFinished = false;
 
     public Transform player;
 
@@ -20,29 +19,33 @@ public class EnemyChase : MonoBehaviour
     public float groundCheckRadius = 0.35f;
     public LayerMask groundLayer;
 
-    [Header("Game Over UI")]
-    public GameObject gameOverImage;
+    [Header("Game Over")]
+    public GameManager gameManager;
 
     private Rigidbody2D rb;
     private bool isGrounded;
     private bool gameEnded = false;
-    private RectTransform gameOverRect;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
 
-        gameFinished = false; // 🔥 RESET
+        gameFinished = false;
 
-        if (gameOverImage != null)
+        if (gameManager == null)
         {
-            gameOverRect = gameOverImage.GetComponent<RectTransform>();
+            gameManager = FindFirstObjectByType<GameManager>();
+        }
+
+        if (gameManager == null)
+        {
+            Debug.LogError("[EnemyChase] No GameManager found in the scene.");
         }
     }
 
     void FixedUpdate()
     {
-        // 🔥 STOP ENEMY WHEN FINISHED
+        // Stop enemy if player missing, game ended, or level finished
         if (player == null || gameEnded || gameFinished) return;
 
         isGrounded = Physics2D.OverlapCircle(
@@ -55,6 +58,7 @@ public class EnemyChase : MonoBehaviour
 
         rb.linearVelocity = new Vector2(directionX * speed, rb.linearVelocity.y);
 
+        // Face the player
         transform.localScale = new Vector3(directionX, 1, 1);
 
         Vector2 lowRayOrigin = new Vector2(
@@ -89,7 +93,6 @@ public class EnemyChase : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collision)
     {
-        // 🔥 PREVENT GAME OVER AFTER FINISH
         if (collision.gameObject.CompareTag("Player") && !gameEnded && !gameFinished)
         {
             gameEnded = true;
@@ -99,37 +102,16 @@ public class EnemyChase : MonoBehaviour
                 GameAudioManager.instance.StopMusic();
             }
 
-            if (gameOverImage != null)
+            if (gameManager != null)
             {
-                gameOverImage.SetActive(true);
-                StartCoroutine(GameOverDropAnimation());
+                Debug.Log("[EnemyChase] Player hit enemy. Triggering Game Over.");
+                gameManager.GameOver();
+            }
+            else
+            {
+                Debug.LogError("[EnemyChase] GameManager is missing.");
             }
         }
-    }
-
-    IEnumerator GameOverDropAnimation()
-    {
-        Time.timeScale = 0f;
-
-        Vector2 startPos = new Vector2(0, 1200);
-        Vector2 endPos = new Vector2(0, 0);
-
-        float duration = 2f;
-        float elapsed = 0f;
-
-        gameOverRect.anchoredPosition = startPos;
-
-        while (elapsed < duration)
-        {
-            elapsed += Time.unscaledDeltaTime;
-            float t = elapsed / duration;
-            t = 1f - Mathf.Pow(1f - t, 3f);
-
-            gameOverRect.anchoredPosition = Vector2.Lerp(startPos, endPos, t);
-            yield return null;
-        }
-
-        gameOverRect.anchoredPosition = endPos;
     }
 
     void OnDrawGizmosSelected()
