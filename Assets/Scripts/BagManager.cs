@@ -11,9 +11,24 @@ public class BagManager : MonoBehaviour
     [Header("UI")]
     public TextMeshProUGUI bagText;
 
+    [Header("Sound Effect")]
+    public AudioClip bagSound;
+    private AudioSource audioSource;
+
     private void Awake()
     {
         instance = this;
+
+        // 🔥 Get or add AudioSource automatically
+        audioSource = GetComponent<AudioSource>();
+        if (audioSource == null)
+        {
+            audioSource = gameObject.AddComponent<AudioSource>();
+        }
+
+        audioSource.playOnAwake = false;
+        audioSource.loop = false;
+        audioSource.spatialBlend = 0f; // 2D sound
     }
 
     private void Start()
@@ -25,6 +40,16 @@ public class BagManager : MonoBehaviour
     {
         collectedBags++;
         UpdateUI();
+
+        // 🔥 PLAY SOUND WHEN BAG IS COLLECTED
+        if (bagSound != null)
+        {
+            audioSource.PlayOneShot(bagSound);
+        }
+        else
+        {
+            Debug.LogWarning("[BagManager] No bagSound assigned!");
+        }
 
         if (collectedBags >= totalBags)
         {
@@ -41,7 +66,7 @@ public class BagManager : MonoBehaviour
     {
         if (bagText != null)
         {
-          bagText.text = "Bags: " + collectedBags + " / " + totalBags;
+            bagText.text = "Bags: " + collectedBags + " / " + totalBags;
         }
     }
 }

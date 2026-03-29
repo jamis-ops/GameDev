@@ -64,6 +64,12 @@ public class GameManager : MonoBehaviour
 
         Debug.Log("[GameManager] GameOver triggered.");
 
+        // STOP BACKGROUND MUSIC HERE
+        if (GameAudioManager.instance != null)
+        {
+            GameAudioManager.instance.StopForGameOver();
+        }
+
         if (gameOverUI == null)
         {
             Debug.LogError("[GameManager] gameOverUI is NULL.");

@@ -11,15 +11,26 @@ public class ExitDoorController : MonoBehaviour
     // If not assigned, ExitDoorController will try to auto-find LevelCompleteManager(s).
     public LevelCompleteManager levelCompleteManager;
 
+    [Header("Finish UI")]
     public GameObject finishImageUI;
     public TextMeshProUGUI scoreText;
-
     public float fadeDuration = 1f;
+
+    [Header("Final Level / Post Credits")]
+    public GameObject postCreditsUI;
+    public float delayBeforeNextScene = 2f;
+    public float delayBeforePostCredits = 2f;
+
+    [Header("Final Level Sound")]
+    public AudioSource finalLevelAudioSource;
+    public AudioClip finalLevelFinishSound;
 
     private bool hasTriggered = false;
     private CanvasGroup finishCanvasGroup;
+    private CanvasGroup postCreditsCanvasGroup;
 
     private float capturedFinalScore = 0f;
+    private bool finalSoundPlayed = false;
 
     void Start()
     {
@@ -31,7 +42,42 @@ public class ExitDoorController : MonoBehaviour
                 finishCanvasGroup = finishImageUI.AddComponent<CanvasGroup>();
 
             finishCanvasGroup.alpha = 0f;
+            finishCanvasGroup.interactable = false;
+            finishCanvasGroup.blocksRaycasts = false;
             finishImageUI.SetActive(false);
+        }
+
+        if (postCreditsUI != null)
+        {
+            postCreditsCanvasGroup = postCreditsUI.GetComponent<CanvasGroup>();
+
+            if (postCreditsCanvasGroup == null)
+                postCreditsCanvasGroup = postCreditsUI.AddComponent<CanvasGroup>();
+
+            postCreditsCanvasGroup.alpha = 0f;
+            postCreditsCanvasGroup.interactable = false;
+            postCreditsCanvasGroup.blocksRaycasts = false;
+            postCreditsUI.SetActive(false);
+        }
+
+        // Auto-create an AudioSource if none is assigned
+        if (finalLevelAudioSource == null)
+        {
+            finalLevelAudioSource = GetComponent<AudioSource>();
+
+            if (finalLevelAudioSource == null)
+            {
+                finalLevelAudioSource = gameObject.AddComponent<AudioSource>();
+            }
+        }
+
+        // Safe default settings for the final level sound
+        if (finalLevelAudioSource != null)
+        {
+            finalLevelAudioSource.playOnAwake = false;
+            finalLevelAudioSource.loop = false;
+            finalLevelAudioSource.ignoreListenerPause = true;
+            finalLevelAudioSource.spatialBlend = 0f;
         }
     }
 
@@ -47,7 +93,8 @@ public class ExitDoorController : MonoBehaviour
             if (IsLevel3() && BagManager.instance != null && !BagManager.instance.AllBagsCollected())
             {
                 Debug.Log("Collect all bags first before exiting!");
-                return;  // Exit if all bags are not collected in Level 3
+                hasTriggered = false; // allow retry after collecting bags
+                return;
             }
 
             TrySaveLevelCompletionProgress();
@@ -61,15 +108,40 @@ public class ExitDoorController : MonoBehaviour
                 ScoreManager.instance.StopTimer();
             }
 
+            // Stop background music for all finished levels
+            if (GameAudioManager.instance != null)
+            {
+                GameAudioManager.instance.StopForLevelFinish();
+            }
+
+            // Play finish sound only on the final level
+            PlayFinalLevelFinishSound();
+
             StartCoroutine(ShowFinishUI());
         }
     }
 
     private bool IsLevel3()
     {
-        // Check if the current level is Level 3 based on scene name or another identifier
         string currentScene = SceneManager.GetActiveScene().name;
-        return currentScene.Contains("Level3"); // Assumes your scene names are like "Level1", "Level2", "Level3"
+        return currentScene.Contains("Level3");
+    }
+
+    private void PlayFinalLevelFinishSound()
+    {
+        if (!IsLevel3()) return;
+        if (finalSoundPlayed) return;
+        if (finalLevelAudioSource == null) return;
+
+        if (finalLevelFinishSound == null)
+        {
+            Debug.LogWarning("[ExitDoorController] finalLevelFinishSound is not assigned.");
+            return;
+        }
+
+        finalSoundPlayed = true;
+        finalLevelAudioSource.clip = finalLevelFinishSound;
+        finalLevelAudioSource.Play();
     }
 
     private void TrySaveLevelCompletionProgress()
@@ -84,6 +156,7 @@ public class ExitDoorController : MonoBehaviour
         // Choose which LevelCompleteManager to use (prefer one matching inferred level).
         LevelCompleteManager chosen = levelCompleteManager;
         LevelCompleteManager[] managers = FindObjectsOfType<LevelCompleteManager>();
+
         if (managers != null && managers.Length > 0)
         {
             if (inferredLevel > 0)
@@ -114,6 +187,7 @@ public class ExitDoorController : MonoBehaviour
 
             int highestUnlockedAfter = PlayerPrefs.GetInt(ProgressKeys.HighestUnlockedLevel, 1);
             int lastCompletedAfter = PlayerPrefs.GetInt(ProgressKeys.LastCompletedLevel, 0);
+
             Debug.Log("[ExitDoorController] After SaveCompletionProgress(): highestUnlockedAfter=" + highestUnlockedAfter +
                       ", lastCompletedAfter=" + lastCompletedAfter);
         }
@@ -136,6 +210,7 @@ public class ExitDoorController : MonoBehaviour
 
             int highestUnlockedAfter = PlayerPrefs.GetInt(ProgressKeys.HighestUnlockedLevel, 1);
             int lastCompletedAfter = PlayerPrefs.GetInt(ProgressKeys.LastCompletedLevel, 0);
+
             Debug.Log("[ExitDoorController] After fallback prefs update(): highestUnlockedAfter=" + highestUnlockedAfter +
                       ", lastCompletedAfter=" + lastCompletedAfter);
         }
@@ -149,6 +224,7 @@ public class ExitDoorController : MonoBehaviour
 
         int digits = 0;
         int value = 0;
+
         for (int i = 0; i < sceneName.Length; i++)
         {
             char c = sceneName[i];
@@ -164,8 +240,12 @@ public class ExitDoorController : MonoBehaviour
 
     IEnumerator ShowFinishUI()
     {
-        finishImageUI.SetActive(true);
-        yield return null;
+        if (finishImageUI != null)
+        {
+            finishImageUI.SetActive(true);
+            finishImageUI.transform.SetAsLastSibling();
+            yield return null;
+        }
 
         int minutes = Mathf.FloorToInt(capturedFinalScore / 60f);
         int seconds = Mathf.FloorToInt(capturedFinalScore % 60f);
@@ -185,11 +265,15 @@ public class ExitDoorController : MonoBehaviour
 
         while (t < fadeDuration)
         {
-            t += Time.deltaTime;
+            t += Time.unscaledDeltaTime;
             float alpha = Mathf.Clamp01(t / fadeDuration);
 
             if (finishCanvasGroup != null)
+            {
                 finishCanvasGroup.alpha = alpha;
+                finishCanvasGroup.interactable = true;
+                finishCanvasGroup.blocksRaycasts = true;
+            }
 
             if (scoreText != null)
             {
@@ -201,10 +285,45 @@ public class ExitDoorController : MonoBehaviour
             yield return null;
         }
 
+        // Normal levels: load next scene
         if (!string.IsNullOrEmpty(nextLevelSceneName))
         {
-            yield return new WaitForSeconds(2f);
+            yield return new WaitForSecondsRealtime(delayBeforeNextScene);
             SceneManager.LoadScene(nextLevelSceneName);
         }
+        else
+        {
+            // Final level: show post credits instead of loading a new level
+            yield return new WaitForSecondsRealtime(delayBeforePostCredits);
+
+            if (postCreditsUI != null)
+            {
+                ShowPostCredits();
+            }
+            else
+            {
+                Debug.LogWarning("[ExitDoorController] Final level reached but postCreditsUI is not assigned.");
+            }
+        }
+    }
+
+    private void ShowPostCredits()
+    {
+        if (postCreditsUI == null) return;
+
+        postCreditsUI.SetActive(true);
+        postCreditsUI.transform.SetAsLastSibling();
+
+        if (postCreditsCanvasGroup == null)
+            postCreditsCanvasGroup = postCreditsUI.GetComponent<CanvasGroup>();
+
+        if (postCreditsCanvasGroup != null)
+        {
+            postCreditsCanvasGroup.alpha = 1f;
+            postCreditsCanvasGroup.interactable = true;
+            postCreditsCanvasGroup.blocksRaycasts = true;
+        }
+
+        Time.timeScale = 0f;
     }
 }

@@ -23,6 +23,12 @@ public class MainMenuManager : MonoBehaviour
     public void StartGame()
     {
         Time.timeScale = 1f;
+
+        if (MainMenuMusicManager.instance != null)
+        {
+            MainMenuMusicManager.instance.StopMusic();
+        }
+
         SceneManager.LoadScene(mapSceneName);
     }
 
@@ -84,6 +90,16 @@ public class MainMenuManager : MonoBehaviour
     public void ExitGame()
     {
         Debug.Log("Game Closed");
+
+        if (MainMenuMusicManager.instance != null)
+        {
+            MainMenuMusicManager.instance.StopMusic();
+        }
+
+        #if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+        #else
         Application.Quit();
+        #endif
     }
 }

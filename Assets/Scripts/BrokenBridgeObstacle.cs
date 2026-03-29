@@ -2,14 +2,11 @@ using UnityEngine;
 
 public class BrokenBridgeObstacle : MonoBehaviour
 {
-    [Header("Reference to GameManager")]
     public GameManager gameManager;
-
     private bool triggered = false;
 
     private void Start()
     {
-        // Auto-find GameManager if not assigned manually
         if (gameManager == null)
         {
             gameManager = FindFirstObjectByType<GameManager>();
@@ -17,7 +14,7 @@ public class BrokenBridgeObstacle : MonoBehaviour
 
         if (gameManager == null)
         {
-            Debug.LogError("[BrokenBridgeObstacle] No GameManager found in the scene.");
+            Debug.LogError("[BrokenBridgeObstacle] No GameManager found in scene.");
         }
     }
 
@@ -25,18 +22,9 @@ public class BrokenBridgeObstacle : MonoBehaviour
     {
         if (triggered) return;
 
-        if (other.CompareTag("Player"))
-        {
-            triggered = true;
-            TriggerGameOver();
-        }
-    }
+        Debug.Log("[BrokenBridgeObstacle] Trigger entered by: " + other.name);
 
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        if (triggered) return;
-
-        if (collision.gameObject.CompareTag("Player"))
+        if (other.CompareTag("Player") || other.transform.root.CompareTag("Player"))
         {
             triggered = true;
             TriggerGameOver();
@@ -47,7 +35,7 @@ public class BrokenBridgeObstacle : MonoBehaviour
     {
         if (gameManager != null)
         {
-            Debug.Log("[BrokenBridgeObstacle] Player hit broken bridge. Triggering Game Over.");
+            Debug.Log("[BrokenBridgeObstacle] Player fell into broken bridge trigger. Game Over.");
             gameManager.GameOver();
         }
         else

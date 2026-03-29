@@ -18,6 +18,10 @@ public class DiscayaWalk : MonoBehaviour
     public float checkRadius = 0.2f;
     public LayerMask groundLayer;
 
+    [Header("Sound Effects")]
+    public AudioSource audioSource;
+    public AudioClip jumpSound;
+
     private Rigidbody2D rb;
     private Animator anim;
     private float horizontalInput;
@@ -33,6 +37,12 @@ public class DiscayaWalk : MonoBehaviour
         rb.freezeRotation = true;
 
         isFinished = false; // 🔥 RESET EVERY LEVEL
+
+        // Optional auto-get AudioSource if not assigned
+        if (audioSource == null)
+        {
+            audioSource = GetComponent<AudioSource>();
+        }
     }
 
     void Update()
@@ -53,6 +63,12 @@ public class DiscayaWalk : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+
+            // 🔥 PLAY JUMP SOUND
+            if (audioSource != null && jumpSound != null)
+            {
+                audioSource.PlayOneShot(jumpSound);
+            }
         }
 
         if (horizontalInput > 0)
