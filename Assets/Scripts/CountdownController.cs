@@ -5,47 +5,64 @@ using System.Collections;
 public class CountdownController : MonoBehaviour
 {
     [Header("UI Elements")]
-    public Image countdownImage; // Image to display numbers and GO
+    public Image countdownImage;
 
     [Header("Countdown Settings")]
-    public Sprite[] countdownSprites; // Array of 3,2,1
-    public Sprite goSprite;           // GO image
-    public float countdownTime = 1.0f; // Seconds per number
-    public float goTime = 0.8f;        // Seconds for GO
+    public Sprite[] countdownSprites;
+    public Sprite goSprite;
+    public float countdownTime = 1.0f;
+    public float goTime = 0.8f;
+
+    private Coroutine countdownRoutine;
+    private bool hasStarted = false;
 
     void Awake()
     {
-        // Ensure image is hidden at start to prevent white box
         if (countdownImage != null)
         {
             countdownImage.enabled = false;
+            countdownImage.color = new Color(1f, 1f, 1f, 0f);
         }
     }
 
     void Start()
     {
-        // Pause game
+        // 🚨 Prevent double start
+        if (hasStarted) return;
+        hasStarted = true;
+
         Time.timeScale = 0f;
 
-        // Start countdown
-        StartCoroutine(CountdownCoroutine());
+        // Stop any music during countdown
+        if (GameAudioManager.instance != null)
+        {
+            GameAudioManager.instance.StopMusicImmediately();
+        }
+
+        // Ensure only ONE coroutine runs
+        if (countdownRoutine != null)
+        {
+            StopCoroutine(countdownRoutine);
+        }
+
+        countdownRoutine = StartCoroutine(CountdownCoroutine());
     }
 
     IEnumerator CountdownCoroutine()
     {
-        // Show numbers 3,2,1
+        // Show 3,2,1
         for (int i = 0; i < countdownSprites.Length; i++)
         {
-            yield return StartCoroutine(ShowSprite(countdownSprites[i], countdownTime));
+            yield return ShowSprite(countdownSprites[i], countdownTime);
         }
 
         // Show GO
         if (goSprite != null)
         {
-            yield return StartCoroutine(ShowSprite(goSprite, goTime));
+            yield return ShowSprite(goSprite, goTime);
         }
 
-        // Hide countdown
+        // Hide UI
         if (countdownImage != null)
         {
             countdownImage.enabled = false;
@@ -54,9 +71,10 @@ public class CountdownController : MonoBehaviour
         // Resume game
         Time.timeScale = 1f;
 
-        // ▶ START BACKGROUND MUSIC AFTER COUNTDOWN
+        // Start music AFTER countdown
         if (GameAudioManager.instance != null)
         {
+            GameAudioManager.instance.UnlockMusic();
             GameAudioManager.instance.PlayMusic();
         }
     }
@@ -68,23 +86,29 @@ public class CountdownController : MonoBehaviour
         countdownImage.sprite = sprite;
         countdownImage.enabled = true;
 
-        // Optional: scale to fit nicely
         countdownImage.SetNativeSize();
+
+        // Reset alpha every time
+        countdownImage.color = new Color(1f, 1f, 1f, 0f);
 
         float t = 0f;
 
         while (t < duration)
         {
-            t += Time.unscaledDeltaTime; // ignore Time.timeScale
+            t += Time.unscaledDeltaTime;
             float alpha = Mathf.Lerp(0f, 1f, t / duration);
             countdownImage.color = new Color(1f, 1f, 1f, alpha);
             yield return null;
         }
 
-        // Ensure fully visible
         countdownImage.color = Color.white;
 
-        // Short pause to make number readable
         yield return new WaitForSecondsRealtime(0.1f);
+    }
+
+    // 🚨 EXTRA SAFETY (prevents duplicate after reload)
+    private void OnEnable()
+    {
+        hasStarted = false;
     }
 }

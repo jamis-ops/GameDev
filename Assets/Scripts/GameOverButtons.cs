@@ -5,7 +5,7 @@ public class GameOverButtons : MonoBehaviour
 {
     [Header("Scene Names")]
     public string mapSceneName = "MapScene";
-    public string mainMenuSceneName = "MainMenu"; // ✅ ADD THIS
+    public string mainMenuSceneName = "MainMenu";
     public string level1SceneName = "Level1";
     public string level2SceneName = "Level2";
     public string level3SceneName = "Level3";
@@ -27,12 +27,18 @@ public class GameOverButtons : MonoBehaviour
             ScoreManager.instance.ResetTimer();
         }
 
+        // Keep music stopped. CountdownController will start it later.
+        if (GameAudioManager.instance != null)
+        {
+            GameAudioManager.instance.StopMusicImmediately();
+        }
+
         string currentScene = SceneManager.GetActiveScene().name;
         LoadSceneIfExists(currentScene);
     }
 
     // =========================
-    // GIVE UP (FIXED)
+    // GIVE UP
     // =========================
     public void GiveUp()
     {
@@ -40,9 +46,15 @@ public class GameOverButtons : MonoBehaviour
 
         Time.timeScale = 1f;
 
+        if (GameAudioManager.instance != null)
+        {
+            GameAudioManager.instance.UnlockMusic();
+            GameAudioManager.instance.StopMusicImmediately();
+        }
+
         Debug.Log("Player Gave Up -> Go to Main Menu");
 
-        LoadSceneIfExists(mainMenuSceneName); // ✅ FIX HERE
+        LoadSceneIfExists(mainMenuSceneName);
     }
 
     // =========================
@@ -66,6 +78,13 @@ public class GameOverButtons : MonoBehaviour
         {
             PlayerPrefs.SetInt("HighestUnlockedLevel", completedLevel + 1);
             PlayerPrefs.Save();
+        }
+
+        // MapScene has no background music, so keep it stopped
+        if (GameAudioManager.instance != null)
+        {
+            GameAudioManager.instance.UnlockMusic();
+            GameAudioManager.instance.StopMusicImmediately();
         }
 
         LoadSceneIfExists(mapSceneName);
